@@ -1,0 +1,67 @@
+/* Importa una fuente de Google Fonts para mejor tipografía */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa; /* Fondo gris claro */
+}
+
+/* Estilos de la barra de navegación */
+.navbar {
+    border-bottom: 3px solid #007bff;
+}
+
+/* Estilos de la sección principal (Hero Section) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://via.placeholder.com/1500x500/343a40/ffffff?text=Fondo+de+Concesionario');
+    background-size: cover;
+    background-position: center;
+    min-height: 40vh; /* Altura mínima de la vista */
+    display: flex;
+    align-items: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hero-section h1 {
+    font-weight: 700 !important;
+}
+
+/* Estilos de la sección de inventario */
+#inventario {
+    background-color: #ffffff;
+}
+
+#inventario h2 {
+    color: #212529; /* Color de título */
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007bff;
+    display: inline-block;
+}
+
+/* Estilos para las tarjetas de producto */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Pequeño efecto de elevación */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Estilos de la sección de contacto */
+#contacto {
+    background-color: #e9ecef;
+}
+
+#contacto .row {
+    background-color: #ffffff !important; /* Fondo blanco para el formulario */
+}
